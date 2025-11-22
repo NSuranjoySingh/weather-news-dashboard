@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: #f4f4f4;
+    color: black;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* Dark mode */
+body.dark {
+    background: #121212;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    margin: 0;
+}
+
+.weather-section, .news-section {
+    margin-top: 30px;
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+}
+
+button {
+    padding: 10px 15px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.weather-box {
+    margin-top: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+body.dark .weather-box {
+    background: #333;
+    color: white;
+}
+
+.news-grid {
+    display: grid;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.news-card {
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+body.dark .news-card {
+    background: #333;
+    color: white;
+}
+
+.news-card a {
+    color: blue;
+}
